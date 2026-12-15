@@ -409,10 +409,10 @@ function drawParticles() {
 function drawMenu(t) {
   backdrop();
   ctx.strokeStyle = '#a7e08b'; ctx.lineWidth = 7;
-  ctx.beginPath(); ctx.arc(368, 74, 30, 0, 7); ctx.stroke();
+  ctx.beginPath(); ctx.arc(340, 74, 29, 0, 7); ctx.stroke();
   ctx.strokeStyle = '#e07a9f';
-  ctx.beginPath(); ctx.arc(414, 74, 30, 0, 7); ctx.stroke();
-  text('DOUBLE TAKE', 640, 74, 58, '#ffffff', 'center');
+  ctx.beginPath(); ctx.arc(384, 74, 29, 0, 7); ctx.stroke();
+  text('DOUBLE TAKE', 678, 74, 58, '#ffffff', 'center');
   text('Two pictures. A handful of sneaky changes. How fast can you ring them all?',
     640, 122, 20, '#c9bdf2', 'center', 600);
   const totalStars = LEVELS.reduce((sum, l) => sum + (game.stars[l.id] || 0), 0);
